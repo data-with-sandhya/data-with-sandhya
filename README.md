@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Sandhya 👋 | Data-with-Sandhya
 
-<!--
-**data-with-sandhya/data-with-sandhya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Data Analyst | Turning Raw Data into Clear Stories
+📊 SQL | Python | Excel | Power BI
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+SQL | Python | Pandas | Excel | Power BI | GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+✈️ Airline Delay Analysis 
+🏦 Banking Dashboard Project 
+
+### 🌱 Currently Learning
+Advanced SQL + Python(Pandas)+ Power BI Dashboards
